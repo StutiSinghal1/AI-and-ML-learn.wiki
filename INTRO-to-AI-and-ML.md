@@ -1,7 +1,7 @@
 AI>ML>DL
 ----*********************----
 AI -Built smart and intelligent machines(like tesla car,google Ai)
-ML- to implement AI -can learn from data-without being explicitly programmed
+ML- to implement AI-making **inferences** and **predictions** from data -can learn from data-without being explicitly programmed
 Deep Learning- sufield of ml that uses ai neural network to learn from data
 ----*********************----
 ML -3 types -sup,unsup,reinf
