@@ -143,16 +143,17 @@ That never talks directly to OpenAI
 
 Always goes through the trusted adult (proxy)
 <img width="917" height="630" alt="image" src="https://github.com/user-attachments/assets/799ae101-310b-47a0-932a-0ddffdac3cce" />
-<html>
-<body>
-<!--StartFragment--><h2 data-start="1886" data-end="1906">Simple comparison</h2>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex w-fit flex-col-reverse">
-Company | Model | Known for
--- | -- | --
-OpenAI | GPT-4 / GPT-4o | Speed, general intelligence
-Anthropic | Claude 3.x | Reasoning, long context, safety
-Google | Gemini | Multimodal, search integration
+Anthropic : Claude :: OpenAI : GPT
+Why enterprises use Anthropic (along with OpenAI)
 
-</div></div><!--EndFragment-->
-</body>
-</html>
+Many enterprises don’t rely on just one LLM. They use both OpenAI and Anthropic because:
+
+1. Reliability & fallback
+
+If GPT fails or times out → use Claude
+
+Your system
+   ↓
+Enterprise Proxy Server
+   ↓
+OpenAI (GPT models) OR Anthropic (Claude models)
