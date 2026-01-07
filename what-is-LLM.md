@@ -8,6 +8,7 @@
 <img width="822" height="407" alt="image" src="https://github.com/user-attachments/assets/59740fe7-2338-4c61-b61e-d1028eb9b7b5" />
 <img width="790" height="432" alt="image" src="https://github.com/user-attachments/assets/36a945f8-35c0-426b-874e-ebc0eafc4ac6" />
 <img width="1605" height="805" alt="image" src="https://github.com/user-attachments/assets/4ed6c1ed-dd30-4765-8de9-e36711bf1b3b" />
+<img width="872" height="423" alt="image" src="https://github.com/user-attachments/assets/b0668ecc-2845-4c1b-ac4d-beb1881a25a8" />
 
 **LLM drawbacks** include hallucinations (making things up)
 <img width="380" height="286" alt="image" src="https://github.com/user-attachments/assets/8a283634-0c9d-40f6-9736-88cc3572d533" />
