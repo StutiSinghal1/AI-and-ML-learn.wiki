@@ -9,7 +9,13 @@
 <img width="790" height="432" alt="image" src="https://github.com/user-attachments/assets/36a945f8-35c0-426b-874e-ebc0eafc4ac6" />
 <img width="1605" height="805" alt="image" src="https://github.com/user-attachments/assets/4ed6c1ed-dd30-4765-8de9-e36711bf1b3b" />
 <img width="872" height="423" alt="image" src="https://github.com/user-attachments/assets/b0668ecc-2845-4c1b-ac4d-beb1881a25a8" />
+<img width="857" height="428" alt="image" src="https://github.com/user-attachments/assets/ba1ce6dd-1af1-410b-a94a-33d4e0bb85a7" />
+<img width="835" height="432" alt="image" src="https://github.com/user-attachments/assets/166d006b-63d7-44e6-86cb-95d6a0d6f244" />
+
 <img width="836" height="432" alt="image" src="https://github.com/user-attachments/assets/ad3990fb-530e-44d7-92be-c618aaa7d800" />
+<img width="882" height="452" alt="image" src="https://github.com/user-attachments/assets/b6e7be81-4023-4cc3-a59b-a911f5c4714f" />
+<img width="858" height="450" alt="image" src="https://github.com/user-attachments/assets/f34a3c90-d207-4e45-8403-70c249c97cf7" />
+<img width="876" height="442" alt="image" src="https://github.com/user-attachments/assets/785c3251-b503-40ce-8f9e-af74edc022e6" />
 
 **LLM drawbacks** include hallucinations (making things up)
 <img width="380" height="286" alt="image" src="https://github.com/user-attachments/assets/8a283634-0c9d-40f6-9736-88cc3572d533" />
