@@ -315,3 +315,6 @@ return ""
 👉 Then we sadly say:
 
 “Nobody answered today.”
+
+# **Define structure in whcih LLM should respond to us**
+<img width="493" height="370" alt="image" src="https://github.com/user-attachments/assets/ac4a3f54-9c23-43aa-80f5-5b42e01a40e7" />
