@@ -157,3 +157,161 @@ Your system
 Enterprise Proxy Server
    ↓
 OpenAI (GPT models) OR Anthropic (Claude models)
+
+The Story: “Trying Many Smart Robots Until One Answers”
+
+Imagine you are asking a question, but you have many smart robots 🤖🤖🤖
+Some are sleepy, some are busy, some don’t answer.
+
+So you say:
+
+“If one robot doesn’t answer, I’ll ask another!”
+
+That’s exactly what this code does.
+
+1. The list of backup robots 🧠
+CLAUDE_FALLBACKS = ["Claude-4-Opus", "Claude-3.7-Sonnet", "Claude-4-Sonnet"]
+
+
+👉 This is a backup list.
+
+If one robot is busy, we try:
+
+Claude-4-Opus
+
+Claude-3.7-Sonnet
+
+Claude-4-Sonnet
+
+Like backup batteries 🔋
+
+2. A helper that talks to one robot at a time 🤖
+def _call_chat_model(...)
+
+
+Think of this function as:
+
+“Ask ONE robot nicely and get its answer.”
+
+What do we give the robot?
+model=model,
+messages=messages,
+max_tokens=max_tokens,
+temperature=0,
+stream=False,
+
+
+👶 Child version:
+
+model → which robot
+
+messages → what we say
+
+max_tokens → how long the answer can be
+
+temperature = 0 → don’t be silly, be serious
+
+stream = False → answer all at once
+
+Show our bracelet 🎫 (authorization)
+extra_headers=provide_bearer_token()
+
+
+👉 This is showing:
+
+“See? I’m allowed to talk to you.”
+
+Add tracking sticker 🏷️
+extra_body=extra_body
+
+
+👉 So adults can later see:
+
+“Who asked what?”
+
+3. Decide how the answer should look 📦
+If we want a special format:
+if response_format is not None:
+
+
+👉 We tell the robot:
+
+“Answer like THIS exactly.”
+
+If we want JSON 🧩
+elif expect_json:
+    kwargs["response_format"] = {"type": "json_object"}
+
+
+👉 That means:
+
+“Answer like a neat LEGO box, not messy words.”
+
+4. Ask the robot the question 🗣️
+resp = client.chat.completions.create(**kwargs)
+
+
+👉 The robot thinks 🤔 and replies.
+
+Take only the answer ✂️
+content = resp.choices[0].message.content
+return (content or "").strip()
+
+
+👉 We:
+
+Ignore extra stuff
+
+Keep only the clean answer
+
+5. Now the BIG MAGIC: trying many robots 🪄
+def call_with_api_fallback(...)
+
+
+This function says:
+
+“I don’t care WHO answers, someone MUST answer!”
+
+6. Try Robot #1 🥇 (GPT-4.1)
+try:
+    return _call_chat_model("gpt-4.1", ...)
+
+
+👉 Ask the smartest robot first.
+
+7. If it fails… try Robot #2 🥈 (GPT-4o)
+except Exception as e1:
+    logging.info("gpt-4.1 failed...")
+
+
+👉 If robot #1 is asleep 😴
+Ask the next one.
+
+8. If that also fails… try the Claude robots 🥉
+for mdl in CLAUDE_FALLBACKS:
+
+
+👉 Go through the backup list one by one:
+
+Claude-4-Opus
+
+Claude-3.7-Sonnet
+
+Claude-4-Sonnet
+
+If one answers → stop immediately 🛑
+return _call_chat_model(mdl, ...)
+
+
+👉 As soon as one robot talks:
+
+“Yay! We’re done!”
+
+9. If ALL robots fail 😢
+logging.error("All models failed.")
+return ""
+
+
+👉 Then we sadly say:
+
+“Nobody answered today.”
