@@ -324,4 +324,8 @@ return ""
 <img width="927" height="642" alt="image" src="https://github.com/user-attachments/assets/a4489a42-d22f-4852-bf48-0c2e038034bb" />
 <img width="601" height="117" alt="image" src="https://github.com/user-attachments/assets/4408f7da-bd37-49f9-84ed-fa993f5ca27a" />
 <img width="1232" height="593" alt="image" src="https://github.com/user-attachments/assets/ff69bd93-4bc6-41bd-b7ae-4e3d0bee52c1" />
+All info in excel and then write back to udh for dashboard
+
+<img width="916" height="837" alt="image" src="https://github.com/user-attachments/assets/e2515a98-c97b-4553-a311-f17d9d9c2324" />
+<img width="721" height="745" alt="image" src="https://github.com/user-attachments/assets/8fa2b272-79e8-4a50-bc0c-beae0fecc036" />
 
