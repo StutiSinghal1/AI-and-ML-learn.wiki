@@ -105,14 +105,14 @@ Allows safe version upgrades
 
 Improves security and isolation
 
-How Kubernetes enables Blue/Green deployment (your example)
-Without Kubernetes 😰
+**How Kubernetes enables Blue/Green deployment (your example)**
+**Without Kubernetes **😰
 
 Replace old model with new one
 
 If it fails → system breaks
-
-With Kubernetes + Argo Rollouts ✅
+[text](url)
+**With Kubernetes + Argo Rollouts ✅**
 
 Blue (Old Model) → serving real users
 
@@ -123,3 +123,18 @@ Test the new version safely
 Gradually switch traffic
 
 Roll back instantly if issues occur
+**What is Amazon EKS?**
+
+Amazon EKS (Elastic Kubernetes Service) is AWS’s managed Kubernetes service.
+**Why EKS is used**
+
+Running Kubernetes on your own is hard.
+EKS removes that complexity by:
+
+Managing the Kubernetes “brain” (control plane)
+
+Handling upgrades and patches
+
+Ensuring high availability
+
+Integrating with AWS security and networking
