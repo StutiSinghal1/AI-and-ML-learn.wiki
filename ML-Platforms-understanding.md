@@ -92,3 +92,34 @@ Data → S3
 Security → IAM  
 Automation → Lambda  
 ML Model → SageMaker
+
+**Kubernetes is used in Model Hosting**
+
+When ML models are deployed as services (APIs), Kubernetes:
+
+Ensures high availability
+
+Handles traffic spikes
+
+Allows safe version upgrades
+
+Improves security and isolation
+
+How Kubernetes enables Blue/Green deployment (your example)
+Without Kubernetes 😰
+
+Replace old model with new one
+
+If it fails → system breaks
+
+With Kubernetes + Argo Rollouts ✅
+
+Blue (Old Model) → serving real users
+
+Green (New Model) → running side-by-side
+
+Test the new version safely
+
+Gradually switch traffic
+
+Roll back instantly if issues occur
